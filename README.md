@@ -9,6 +9,7 @@ Welcome to IRCT. We are committed to protecting your privacy. This Privacy Polic
 ## Data Storage
 
 ### Local Storage Only
+
 - All your details are stored **locally in your browser's Local Storage**
 - Your data stays on your device only
 - We do **NOT** store your data on any external server
@@ -17,11 +18,13 @@ Welcome to IRCT. We are committed to protecting your privacy. This Privacy Polic
 ## Information We Collect
 
 ### Basic Information (Stored Locally)
+
 - Name
 - Contact details
 - Preferences and settings
 
 ### What We DO NOT Collect
+
 - ❌ Credit/Debit Card details
 - ❌ Bank account information
 - ❌ CVV or PIN numbers
@@ -30,6 +33,7 @@ Welcome to IRCT. We are committed to protecting your privacy. This Privacy Polic
 ## Payment Methods
 
 We only support secure payment methods:
+
 - ✅ **Wallet** - Add money to your wallet
 - ✅ **UPI** - Pay directly via UPI
 - ✅ **Paytm/PhonePe/GPay** - Mobile wallet payments
@@ -46,6 +50,7 @@ We only support secure payment methods:
 ## Data Security
 
 Your data is secure because:
+
 - Stored only in your browser's local storage
 - Never transmitted to external servers
 - You have full control over your data
@@ -54,6 +59,7 @@ Your data is secure because:
 ## Your Rights
 
 You have full control:
+
 - Access your data anytime (check browser local storage)
 - Delete all data by clearing browser storage
 - No account deletion request needed - you control everything
@@ -61,6 +67,7 @@ You have full control:
 ## Clear Your Data
 
 To remove all your data:
+
 1. Open browser settings
 2. Go to Privacy/Storage settings
 3. Clear Local Storage for this site
@@ -75,6 +82,3 @@ If you have any questions, contact us at:
 ---
 
 © 2026 IRCT. All Rights Reserved.
-
-
-hiii
