@@ -75,6 +75,3 @@ If you have any questions, contact us at:
 ---
 
 © 2026 IRCT. All Rights Reserved.
-
-
-hiii
